@@ -16,8 +16,8 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "nav-bookshelf",
-          title: "bookshelf",
+        },{id: "nav-selected-bookshelf",
+          title: "selected bookshelf",
           description: "",
           section: "Navigation",
           handler: () => {
@@ -360,26 +360,26 @@ ninja.data = [{
             window.location.href = "/blog/2000/template/";
           
         },
-      },{id: "books-an-enquiry-concerning-human-understanding",
-          title: 'An Enquiry Concerning Human Understanding',
+      },{id: "books-the-mahabharata",
+          title: 'The Mahabharata',
           description: "",
           section: "Books",handler: () => {
-              window.location.href = "/books/an_enquiry_concerning_human_understanding/";
+              window.location.href = "/books/the_mahabharata/";
+            },},{id: "books-nineteen-eighty-four",
+          title: 'Nineteen Eighty Four',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/nineteen_eighty_four/";
             },},{id: "books-animal-farm",
           title: 'Animal Farm',
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/animal_farm/";
-            },},{id: "books-beyond-good-and-evil",
-          title: 'Beyond Good and Evil',
+            },},{id: "books-the-catcher-in-the-rye",
+          title: 'The Catcher in the Rye',
           description: "",
           section: "Books",handler: () => {
-              window.location.href = "/books/beyond_good_and_evil/";
-            },},{id: "books-discourse-on-method",
-          title: 'Discourse on Method',
-          description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/books/discourse_on_method/";
+              window.location.href = "/books/the_catcher_in_the_rye/";
             },},{id: "books-ethics",
           title: 'Ethics',
           description: "",
@@ -390,56 +390,71 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/meditations/";
-            },},{id: "books-meditations-on-first-philosophy",
-          title: 'Meditations on First Philosophy',
-          description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/books/meditations_on_first_philosophy/";
-            },},{id: "books-nineteen-eighty-four",
-          title: 'Nineteen Eighty Four',
-          description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/books/nineteen_eighty_four/";
-            },},{id: "books-notes-from-the-underground",
-          title: 'Notes from the Underground',
-          description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/books/notes_from_the_underground/";
-            },},{id: "books-the-bhagavad-gita",
-          title: 'The Bhagavad Gita',
-          description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/books/the_bhagavad_gita/";
-            },},{id: "books-the-genealogy-of-morals",
-          title: 'The Genealogy of Morals',
-          description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/books/the_genealogy_of_morals/";
-            },},{id: "books-the-iliad",
-          title: 'The Iliad',
-          description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/books/the_iliad/";
-            },},{id: "books-the-mahabharata",
-          title: 'The Mahabharata',
-          description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/books/the_mahabharata/";
-            },},{id: "books-the-prince",
-          title: 'The Prince',
-          description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/books/the_prince/";
             },},{id: "books-the-republic",
           title: 'The Republic',
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_republic/";
+            },},{id: "books-the-bhagavad-gita",
+          title: 'The Bhagavad Gita',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/the_bhagavad_gita/";
+            },},{id: "books-the-prince",
+          title: 'The Prince',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/the_prince/";
+            },},{id: "books-discourse-on-method",
+          title: 'Discourse on Method',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/discourse_on_method/";
+            },},{id: "books-meditations-on-first-philosophy",
+          title: 'Meditations on First Philosophy',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/meditations_on_first_philosophy/";
+            },},{id: "books-beyond-good-and-evil",
+          title: 'Beyond Good and Evil',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/beyond_good_and_evil/";
+            },},{id: "books-an-enquiry-concerning-human-understanding",
+          title: 'An Enquiry Concerning Human Understanding',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/an_enquiry_concerning_human_understanding/";
             },},{id: "books-the-stranger",
           title: 'The Stranger',
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_stranger/";
+            },},{id: "books-the-genealogy-of-morals",
+          title: 'The Genealogy of Morals',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/the_genealogy_of_morals/";
+            },},{id: "books-notes-from-the-underground",
+          title: 'Notes from the Underground',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/notes_from_the_underground/";
+            },},{id: "books-the-iliad",
+          title: 'The Iliad',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/the_iliad/";
+            },},{id: "books-philosophy-of-science-a-very-short-introduction",
+          title: 'Philosophy of Science: A Very Short Introduction',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/philosophy_of_science/";
+            },},{id: "books-nicomachean-ethics",
+          title: 'Nicomachean Ethics',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/nicomachean_ethics/";
             },},{id: "projects-project-1",
           title: 'project 1',
           description: "with background image",
