@@ -2,7 +2,7 @@
 layout: book-review
 title: Animal Farm
 author: George Orwell
-olid: OL7577246M
+olid: OL23269355M
 isbn: 0451526341
 categories: classics literature fiction politics
 started: 2024-01-01

@@ -2,7 +2,7 @@
 layout: book-review
 title: The Iliad
 author: Homer
-olid: OL24210448M
+olid: OL62698206M
 isbn: 0226469409
 categories: classics literature history
 started: 2026-08-06

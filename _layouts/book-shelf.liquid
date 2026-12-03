@@ -7,13 +7,22 @@ layout: page
   {% assign collection = site[page.collection] %}
   {% if collection and collection.size > 0 %}
     {% for item in collection reversed %}
-      {% assign current_year = item.date | date: '%Y' %}
+      {% if item.finished %}
+        {% assign current_year = item.finished | date: '%Y' %}
+      {% elsif item.started %}
+        {% assign current_year = item.started | date: '%Y' %}
+      {% else %}
+        {% assign current_year = item.date | date: '%Y' %}
+      {% endif %}
       {% if current_year != year %}
         {% unless forloop.first %}
           </ul>
         {% endunless %}
-
-
+        <h1 id="y{{ current_year }}">
+          <a href="{{ current_year | prepend: '/books/' | relative_url }}">{{ current_year }}</a>
+        </h1>
+        <ul>
+          {% assign year = current_year %}
       {% endif %}
 
       <figure class="cover">
