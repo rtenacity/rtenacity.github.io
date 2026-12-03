@@ -31,4 +31,6 @@ Hi there! I’m a freshman at Princeton University. I plan to major in physics a
 
 My research focuses on applying computational techniques to physics problems, particularly in the areas of dark matter and astrophysics. I'm also interested in physics-informed machine learning and its applications to speeding up simulations in across disciplines. You can view my [publications](/publications/) to learn more about my work.
 
+I also like to write (occasionally) about random things on my [blog](/blog/). You can also view my [selected bookshelf](/books/) to see some of the books I've read that I found interesting.
+
 
